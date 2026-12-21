@@ -1,6 +1,33 @@
 {
   "rows": [
     {
+      "id": 770,
+      "video_id": "4BXOvGSiN5I",
+      "title": "I TRIED TO EAT AT EVERY STALL AT THE BIGGEST CHRISTMAS MARKET IN THE COUNTRY! | BeardMeatsFood",
+      "restaurant": "the biggest Christmas market",
+      "address": null,
+      "city": "BeardMeatsFood",
+      "country_code": null,
+      "date_attempted": "2026-12-20",
+      "result": "unknown",
+      "type": "quantity",
+      "food_type": null,
+      "cuisine": "other",
+      "kind": "challenge",
+      "weight_lb": null,
+      "view_count": 2240899,
+      "collaborators": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/4BXOvGSiN5I/hqdefault.jpg",
+      "place_source": "opencage",
+      "food_volume_score": 0,
+      "time_limit_score": 0,
+      "success_rate_score": 0,
+      "spiciness_score": 0,
+      "food_diversity_score": 0,
+      "risk_level_score": 0,
+      "trip_name": null
+    },
+    {
       "id": 769,
       "video_id": "pNcfZhw-Cpw",
       "title": "CAN MY SISTER BEAT 'THE THREE PEAKS' PIZZA CHALLENGE!? | BeardMeatsFood",
